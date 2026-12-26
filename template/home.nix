@@ -60,15 +60,6 @@ let
       <div>
         <a href="https://unixcore.sh/olduser">Unixcore Site</a>
       </div>
-      <div>
-        <a href="https://asmsim.ngill.net">AQA Assembly Language Simulator</a>
-      </div>
-      <div>
-        <a href="https://mastermind.ngill.net">Mastermind Game</a>
-      </div>
-      <div style="margin-bottom: 1em;">
-        <a href="https://archive.ngill.net">Site Archives</a>
-      </div>
     </div>
   '';
 
